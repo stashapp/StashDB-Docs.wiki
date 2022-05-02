@@ -3,14 +3,12 @@ Welcome to the new StashDB Guidelines Wiki! We will be migrating our loose guide
 
 Most of the Guidelines will be organized under pages for Performers, Scenes, Studios, and Tags. These sections can also be found on the right side of this webpage. More general tips and directions can be found below these section headings.
 
-_(The section headings below are currently broken, because those pages have not been created yet.)_
-
 ***
 
-* ### [Performers]()
-* ### [Scenes]()
-* ### [Studios]()
-* ### [Tags]()
+* **[Performers](https://github.com/stashapp/StashBox-Docs/wiki/Performers)**
+* **[Scenes](https://github.com/stashapp/StashBox-Docs/wiki/Scenes)**
+* **[Studios](https://github.com/stashapp/StashBox-Docs/wiki/Studios)**
+* **[Tags](https://github.com/stashapp/StashBox-Docs/wiki/Tags)**
 
 ***
 

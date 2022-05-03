@@ -1,3 +1,11 @@
+
+***
+In addition to the sidebar on the right, the links below will take you to the broad categories within the Performers page. Additional links to more specific sections will also be listed after the jump.
+- **[General Tips for Performers](#general-tips-for-performers)**
+- **[Performer Images](#performer-images)**
+
+***
+
 # General Tips for Performers
 The following sections are general tips and tricks for potentially confusing aspects in our database for performers. Because they don't represent explicit decisions concerning database management or curation, they do not require formal approval.
 

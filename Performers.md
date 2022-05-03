@@ -1,1 +1,63 @@
-[Placeholder]
+# General Tips for Performers
+The following sections are general tips and tricks for potentially confusing aspects in our database for performers. Because they don't represent explicit decisions concerning database management or curation, they do not require formal approval.
+
+- **[Handling Ambiguous Performers](#handling-ambiguous-performers)**
+- **[Performer Merge Targets](#performer-merge-targets)**
+- **[Set Performance Aliases on Merge](#set-performance-aliases-on-merge)**
+- **[Performer Image Sort Order](#performer-image-sort-order)**
+- **[Performer Image Selection](#performer-image-selection)**
+
+## Handling Ambiguous Performers
+Many performer entries are considered "ambiguous", with multiple performers sharing the same entry on StashDB. This happens most often with single names with no last name or initial, for example "Anna" or "Tony". Currently, the only way to handle these is to reassign the performer on every scene individually which can be tedious and time-consuming. This also often requires the creation of multiple performer entries that do not exist separately yet, which slows down the process even more. There are plans to split these problem entries into multiple performers by studio/network to speed up the process with simple merges. This method is not possible yet.
+
+## Performer Merge Targets
+When merging, click the blue "Merge" button on the performer entry you would like to keep. This will be the "merge target." Best practice is to use the entry with the preferred primary name as your merge target when possible. In other words, please refrain from merging and renaming if one of the merged performer entries already has the preferred name. This may require merging an entry with more information into an entry with less, so be sure to include any potentially lost information in your merge submission.
+
+## Set Performance Aliases on Merge
+When merging performers, there is a checkbox that says, "Set performance aliases to old name." The performance alias is used to show what name the studio used for that performer on that particular scene at the time of release. When this box is checked, all scenes without a performance alias will fill this field with the pre-merge performer name. Typically, the box should only be unchecked (it's enabled by default) when a merged name is exactly the same as the merge target's name. We don't want StashDB to say "Jane Doe (credited as Jane Doe)", essentially. This will sometimes require separating merges into two submissions: one with the box checked and one with it unchecked.
+
+## Performer Image Sort Order
+Images are currently ranked by size. This means the vertical image (portrait orientation) with the largest resolution is shown first, with the rest in descending order. Any horizontal images (landscape orientation) come last, also descending in size. Knowing this, it should be easier to find and recognize images that do not meet our minimum requirements.
+
+## Performer Image Selection
+A variety of performer images is welcomed and encouraged. This includes different "looks" from throughout a performer's career as well as various crops and poses. Different hair styles and colors, different body types or ages, with clothes or without clothes, close-up headshots or full body portraits, facing towards the camera or facing away, etc. More options on StashDB means a greater likelihood that users can find their preferred "type" of performer image to import into Stash. Just be sure that any images you add don't violate any of the separate requirements listed below.
+
+***
+
+# Performer Images
+The following sections have already been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future.
+
+- [Performer Aspect Ratio](#performer-aspect-ratio)
+- [Performer Image Size](#performer-image-size)
+- [Performer Placeholder Images](#performer-placeholder-images)
+- [Performer Watermarks / Logos](#performer-watermarks--logos)
+- [Multi-Performer Images](#multi-performer-images)
+- [Hardcore Performer Images](#hardcore-performer-images)
+
+## Performer Aspect Ratio
+Our preferred aspect ratio for vertical images (portrait orientation) is 2:3. For example, a resolution of 800x1200 has a 2:3 ratio. Some images may need to be cropped with a user's choice of image editing software to achieve this ratio. There is no hard requirement for enforcing this ratio at this time.
+
+_Unconfirmed guideline, subject to change pending formal approval._
+
+## Performer Image Size
+The maximum size for images in the Stash-Box software is 1280 pixels. Anything larger than that in either dimension will be downscaled automatically to that size. Images may be removed as "low quality" if they are considered too small or blurry if better alternative images are available for the performer. However, no specific minimum resolution has been agreed upon at this time.
+
+_Unconfirmed guideline, subject to change pending formal approval._
+
+## Performer Placeholder Images
+Studios will often use anonymous placeholder images when they don't have anything else for a performer. These placeholder images should not be added to StashDB and any existing placeholders should be removed, even if they are the only images available for a performer. When imported into Stash, they can trick filters into thinking a performer has an image attached even though that image is functionally useless.
+
+## Performer Watermarks / Logos
+Images that contain watermarks or studio logos should be removed as "low quality" if better images are already available for a performer. Sometimes, these images can be cropped to remove unwanted watermarks or logos with your choice of image editing software.
+
+_Unconfirmed guideline, subject to change pending formal approval._
+
+## Multi-Performer Images
+Images that contain multiple people should be removed as "low quality" if better alternative images are available for the performer. Sometimes, these images can be cropped to remove unwanted subjects with your choice of image editing software.
+
+_Unconfirmed guideline, subject to change pending formal approval._
+
+## Hardcore Performer Images
+Images that contain explicit sex acts should be removed as "low quality" if better alternative images are available for the performer. Sometimes, these images can be cropped to remove hardcore content with your choice of image editing software.
+
+_Unconfirmed guideline, subject to change pending formal approval._

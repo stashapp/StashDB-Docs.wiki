@@ -24,6 +24,7 @@ The following sections are general advice and explanations for potentially confu
 * **[Contributing to StashDB](#contributing-to-stashdb)**
 * **[Unconfirmed Guidelines](#unconfirmed-guidelines)**
 * **[Guideline Proposals](#guideline-proposals)**
+* **[Edit Comments](#edit-comments)**
 * **[Backlog Spreadsheet](#backlog-spreadsheet)**
 * **[AdBlockers](#adblockers)**
 
@@ -54,6 +55,9 @@ All this means is that the language has not been formally approved by the commun
 
 ## Guideline Proposals
 If you would like to make a change or addition to the guidelines in this Wiki, please ask about your idea in our **#ministry-of-truth** channel on [Discord](#joining-our-discord) first. If your suggestion gains traction there, a formal proposal will need to be approved by the community in the **#stashbox-guidelines** channel. Only users with elevated Discord roles will be able to post proposals there.
+
+## Edit Comments
+Regardless of what kind of edit you're submitting, always include in the comment field what you are doing and why. Bigger or more drastic changes will likely require longer comments, but simple changes likely won't need much. Also please remember to note what you are using as the source of your edit when appropriate. These notes will be helpful when considering further edits in addition to justifying your actions now to those who will be voting on it.
 
 ## Backlog Spreadsheet
 Not everything can be fixed directly from StashDB's UI. For these exceptions, we have a spreadsheet hosted on Google Sheets to log corrections until they can be handled at a later date. There are several pages in the backlog, so make sure you find the correct one. Its most common use right now is to log incorrect fingerprints.

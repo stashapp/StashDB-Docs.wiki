@@ -28,7 +28,7 @@ When merging performers, there is a checkbox that says, "Set performance aliases
 Images are currently ranked by size. This means the vertical image (portrait orientation) with the largest resolution is shown first, with the rest in descending order. Any horizontal images (landscape orientation) come last, also descending in size. Knowing this, it should be easier to find and recognize images that do not meet our minimum requirements.
 
 ## Performer Image Selection
-A variety of performer images is welcomed and encouraged. This includes different "looks" from throughout a performer's career as well as various crops and poses. Different hair styles and colors, different body types or ages, with clothes or without clothes, close-up headshots or full body portraits, facing towards the camera or facing away, etc. More options on StashDB means a greater likelihood that users can find their preferred "type" of performer image to import into Stash. Just be sure that any images you add don't violate any of the separate requirements listed below.
+A variety of performer images is welcomed and encouraged. This includes different "looks" from throughout a performer's career as well as various crops and poses. Different hair styles and colors, different body types or ages, with clothes or without clothes, close-up headshots or full body portraits, facing towards the camera or facing away, etc. Images that include distinctive features like tattoos may help with easier identification as well. More options on StashDB means a greater likelihood that users can find an appropriate image for importing into Stash or for identifying performers. Just be sure that any images you add don't violate any of the separate requirements listed below.
 
 ***
 

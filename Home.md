@@ -1,9 +1,11 @@
 # StashDB Contribution Guidelines
-Welcome to the new StashDB Guidelines Wiki! We will be migrating our loose guidelines from the old Google Doc to this Wiki in the coming days, with plans for mirroring this language on StashDB itself in the future. If there is any disagreement between the Google Doc's language with the guidelines in this Wiki, always prefer the Wiki. It will be the most recently updated, so it should be considered your primary resource moving forward.
+**Welcome to the new StashDB Guidelines Wiki!**
 
-Most of the Guidelines will be organized under pages for Performers, Scenes, Studios, and Tags. These sections can also be found on the right side of this webpage. More general tips and directions can be found below these section headings.
+We will be migrating our loose guidelines from the old Google Doc to this Wiki in the coming days, with plans for mirroring this language on StashDB itself in the future. If there is any disagreement between the Google Doc's language with the guidelines in this Wiki, always prefer the Wiki. It will be the most recently updated, so it should be considered your primary resource moving forward.
 
 ***
+
+Most of the Guidelines will be organized under pages for Performers, Scenes, Studios, and Tags. These sections can also be found on the right side of this webpage.
 
 * **[Performers](https://github.com/stashapp/StashBox-Docs/wiki/Performers)**
 * **[Scenes](https://github.com/stashapp/StashBox-Docs/wiki/Scenes)**
@@ -12,20 +14,51 @@ Most of the Guidelines will be organized under pages for Performers, Scenes, Stu
 
 ***
 
+# General Tips for StashDB
+The following sections are general advice and explanations for potentially confusing aspects in our database. Because they don't represent explicit decisions concerning database management or curation, they do not require formal approval. Additional **General Tips** sections specific to [Performers](https://github.com/stashapp/StashBox-Docs/wiki/Performers#general-tips-for-performers), [Scenes](https://github.com/stashapp/StashBox-Docs/wiki/Scenes#general-tips-for-scenes), [Studios](https://github.com/stashapp/StashBox-Docs/wiki/Studios#general-tips-for-studios), and [Tags](https://github.com/stashapp/StashBox-Docs/wiki/Tags#general-tips-for-tags) can be found on each of their respective pages. The sections below cover broader subjects that are not exclusive to one of those four categories.
+
+* **[What is StashDB?](#what-is-stashdb)**
+* **[What Makes StashDB Better?](#what-makes-stashdb-better)**
+* **[Joining Our Discord](#joining-our-discord)**
+* **[Accessing StashDB](#accessing-stashdb)**
+* **[Contributing to StashDB](#contributing-to-stashdb)**
+* **[Unconfirmed Guidelines](#unconfirmed-guidelines)**
+* **[Guideline Proposals](#guideline-proposals)**
+* **[Backlog Spreadsheet](#backlog-spreadsheet)**
+* **[AdBlockers](#adblockers)**
+
 ## What is StashDB?
-StashDB is our shared, public instance of the Stash-Box software. It hosts information about a wide variety of scenes, studios, and performers that can be easily pulled into your own installation of Stash. It does not host any video files. Very few users will have reason to host a Stash-Box instance themselves, so if you're confused by the terminology just focus on linking StashDB to your local installation of Stash. Detailed instructions for connecting to StashDB can be found in the pinned messages of our #stashbox-invites channel on Discord.
+StashDB is our shared public instance of the Stash-Box software. It hosts information about a wide variety of scenes, studios, and performers that can be easily pulled into your own installation of Stash. It does not host any video files or link to any downloads. Very few users will have reason to host or install a Stash-Box instance themselves, so if you're confused by the terminology just focus on [linking StashDB to your local installation of Stash](#accessing-stashdb). Detailed instructions for connecting to StashDB can be found in the pinned messages of our **#stashbox-invites** channel on [Discord](#joining-our-discord).
+
+## What Makes StashDB Better?
+StashDB is not the only source of much of its metadata. When filling out information in Stash, you will likely use multiple sources to cover various parts of your collection. Stash has a helpful [repository of scrapers](https://github.com/stashapp/CommunityScrapers) to assist with that. Each source will have its own strengths and weaknesses, just like StashDB. However, the main advantages of using StashDB over similar databases are:
+1. **Full continuing integration with Stash.** Stash, Stash-Box, and StashDB are all part of the same shared project. They all enjoy the benefits of parallel development, always keeping each other in mind when creating or updating new features. Updating info in Stash from StashDB should be easier and more versatile than using other sources, just as updating StashDB from within Stash should become more convenient as well.
+2. **The ability to match your files with scene entries on StashDB using hashes/fingerprints alone.** With the inclusion of [perceptual hashes](https://hackerfactor.com/blog/index.php%3F/archives/432-Looks-Like-It.html), even files of differing resolutions, encodes, or download sources will often be similar enough to still match with StashDB. In other words, your files and their hashes don't have to be exact matches with the fingerprints on StashDB. Stash will be able to find matches as long as your video _looks just similar enough_ to somebody else's fingerprint submission. This level of fuzzy matching makes our system much more reliable, flexible, and versatile than alternative approaches.
+
+## Joining Our Discord
+The Stash Discord server is your best bet for finding help and resources relating to Stash, Stash-Box, and StashDB. You will need to have a Discord account and join our server in order to [access StashDB](#accessing-stashdb). You could create a temporary throwaway account on Discord for this purpose if you'd like. However, if you would like to [contribute more than just hashes to StashDB](#contributing-to-stashdb), you will also be expected to be reachable on Discord. 
+
+[The link to our Discord server can be found here.](https://discord.gg/2TsNFKt)
+
+## Accessing StashDB
+You will need to create a StashDB account to access it from within Stash. Instructions for creating an account and connecting it to Stash can only be found in [our Discord server](#joining-our-discord) at this time. Look for the pinned messages in the **#stashbox-invites** channel for detailed instructions.
+
+## Contributing to StashDB
+Every StashDB account is able to submit fingerprints/hashes from within the Scene Tagger view of Stash. This does not require any additional permissions. However, if you would like to add or edit performers, scenes, studios, or tags, you will need to be granted additional privileges. Requesting edit access is not difficult. Detailed instructions can be found pinned to the **#stashbox-invites** channel on [Discord](#joining-our-discord). Please note that you will be expected to be reachable on Discord if you become an active contributor on StashDB. This is because there is no messaging or notification system from within StashDB at this time. If we cannot reach you over Discord, your edit rights may be revoked by an admin after repeated violations of our guidelines.
 
 ## Unconfirmed Guidelines
 Early on, many of this Wiki's sections will have this message at the bottom:
 > _Unconfirmed guideline, subject to change pending formal approval._
 
-All this means is that the language has not been formally approved by the community in our #stashbox-guidelines channel on Discord yet. Contributors are still expected to follow these unconfirmed guidelines, but should know that they are subject to change in the near future.
+All this means is that the language has not been formally approved by the community in our **#stashbox-guidelines** channel on [Discord](#joining-our-discord) yet. Contributors are still expected to follow these unconfirmed guidelines, but should know that they are subject to change in the near future.
 
 ## Guideline Proposals
-If you would like to make a change or addition to the guidelines in this Wiki, please ask about your idea in our #ministry-of-truth channel on Discord first. If your suggestion gains traction there, a formal proposal will need to be approved by the community in the #stashbox-guidelines channel. Only users with elevated Discord roles will be able to post proposals there.
+If you would like to make a change or addition to the guidelines in this Wiki, please ask about your idea in our **#ministry-of-truth** channel on [Discord](#joining-our-discord) first. If your suggestion gains traction there, a formal proposal will need to be approved by the community in the **#stashbox-guidelines** channel. Only users with elevated Discord roles will be able to post proposals there.
 
 ## Backlog Spreadsheet
-Not everything can be fixed directly from StashDB's UI. For these exceptions, we have a spreadsheet hosted on Google Sheets to log corrections until they can be handled at a later date. There are several pages in the backlog, so make sure you find the correct one. Its most common use right now is to log incorrect fingerprints. [Our backlog spreadsheet can be found here](https://docs.google.com/spreadsheets/u/0/d/1eiOC-wbqbaK8Zp32hjF8YmaKql_aH-yeGLmvHP1oBKQ/edit).
+Not everything can be fixed directly from StashDB's UI. For these exceptions, we have a spreadsheet hosted on Google Sheets to log corrections until they can be handled at a later date. There are several pages in the backlog, so make sure you find the correct one. Its most common use right now is to log incorrect fingerprints.
+
+[Our backlog spreadsheet can be found here.](https://docs.google.com/spreadsheets/u/0/d/1eiOC-wbqbaK8Zp32hjF8YmaKql_aH-yeGLmvHP1oBKQ/edit)
 
 ## AdBlockers
 Be sure to disable you browser's ad-blocker for StashDB's domain, or add the domain to the allow/white list. StashDB does not host ads of any kind, but some image URLs will get false-flagged as advertisements and will fail to load. These images will appear to be broken on the webpage.

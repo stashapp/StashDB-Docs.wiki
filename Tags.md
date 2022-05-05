@@ -62,7 +62,7 @@ If the tag you're editing doesn't have a category yet, try to assign one in the 
 ***
 
 # Assigning Tags
-The following sections have already been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
+The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
 - **[Priority Sources for Tags](#priority-sources-for-tags)**
 - **[]()**
@@ -75,14 +75,14 @@ _Unconfirmed guideline, subject to change pending formal approval._
 ***
 
 # Editing Tags
-The following sections have already been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
+The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
 - **[]()**
 
 ***
 
 # Merging Tags
-The following sections have already been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
+The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
 - **[Merging Sorted Tags](#merging-sorted-tags)**
 - **[]()**

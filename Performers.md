@@ -34,12 +34,12 @@ A variety of performer images is welcomed and encouraged. This includes differen
 # Performer Images
 The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
-- [Performer Aspect Ratio](#performer-aspect-ratio)
-- [Performer Image Size](#performer-image-size)
-- [Performer Placeholder Images](#performer-placeholder-images)
-- [Performer Watermarks / Logos](#performer-watermarks--logos)
-- [Multi-Performer Images](#multi-performer-images)
-- [Hardcore Performer Images](#hardcore-performer-images)
+- **[Performer Aspect Ratio](#performer-aspect-ratio)**
+- **[Performer Image Size](#performer-image-size)**
+- **[Performer Placeholder Images](#performer-placeholder-images)**
+- **[Performer Watermarks / Logos](#performer-watermarks--logos)**
+- **[Multi-Performer Images](#multi-performer-images)**
+- **[Hardcore Performer Images](#hardcore-performer-images)**
 
 ## Performer Aspect Ratio
 Our preferred aspect ratio for vertical images (portrait orientation) is 2:3. For example, a resolution of 800x1200 has a 2:3 ratio. Some images may need to be cropped with a user's choice of image editing software to achieve this ratio. There is no hard requirement for enforcing this ratio at this time.

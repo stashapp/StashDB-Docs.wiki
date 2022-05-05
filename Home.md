@@ -14,8 +14,8 @@ Most of the Guidelines will be organized under pages for Performers, Scenes, Stu
 
 ***
 
-# General Tips for StashDB
-The following sections are general advice and explanations for potentially confusing aspects in our database. Because they don't represent explicit decisions concerning database management or curation, they do not require formal approval. Additional **General Tips** sections specific to [Performers](https://github.com/stashapp/StashBox-Docs/wiki/Performers#general-tips-for-performers), [Scenes](https://github.com/stashapp/StashBox-Docs/wiki/Scenes#general-tips-for-scenes), [Studios](https://github.com/stashapp/StashBox-Docs/wiki/Studios#general-tips-for-studios), and [Tags](https://github.com/stashapp/StashBox-Docs/wiki/Tags#general-tips-for-tags) can be found on each of their respective pages. The sections below cover broader subjects that are not exclusive to one of those four categories.
+# Getting Started: StashDB
+The following sections are general advice and explanations for potentially confusing aspects in our database. Because they don't represent explicit decisions concerning database management or curation, they do not require formal approval. Additional **Getting Started** sections specific to [Performers](https://github.com/stashapp/StashBox-Docs/wiki/Performers#getting-started-performers), [Scenes](https://github.com/stashapp/StashBox-Docs/wiki/Scenes#getting-started-scenes), [Studios](https://github.com/stashapp/StashBox-Docs/wiki/Studios#getting-started-studios), and [Tags](https://github.com/stashapp/StashBox-Docs/wiki/Tags#getting-started-tags) can be found on each of their respective pages. The sections below cover broader subjects that are not exclusive to one of those four categories.
 
 * **[What is StashDB?](#what-is-stashdb)**
 * **[What Makes StashDB Better?](#what-makes-stashdb-better)**

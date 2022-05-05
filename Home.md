@@ -1,7 +1,7 @@
 # StashDB Contribution Guidelines
 **Welcome to the new StashDB Guidelines Wiki!**
 
-We have migrated our loose guidelines from the old Google Doc to this Wiki, with plans for mirroring this language on StashDB itself in the future. If there is any disagreement between the Google Doc's language with the guidelines in this Wiki, always prefer the Wiki. The Google Doc has been deprecated and will see no further updates. This Wiki should be considered your primary resource moving forward instead. It is very much a work in progress at this time so watch for many updates in the coming days.
+We have migrated our loose guidelines from the old Google Doc to this Wiki, with plans for mirroring this language on StashDB itself in the future. If there is any disagreement between the Google Doc's language with the guidelines in this Wiki, always prefer the Wiki. The Google Doc has been deprecated and will see no further updates. This Wiki should be considered your primary resource moving forward instead. It is very much a work in progress at this time so watch for significant updates in the coming days.
 
 ***
 

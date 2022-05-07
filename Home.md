@@ -25,6 +25,7 @@ The following sections are general advice and explanations for potentially confu
 * **[Unconfirmed Guidelines](#unconfirmed-guidelines)**
 * **[Guideline Proposals](#guideline-proposals)**
 * **[Edit Comments](#edit-comments)**
+* **[Low Effort Submissions](#low-effort-submissions)**
 * **[Backlog Spreadsheet](#backlog-spreadsheet)**
 * **[AdBlockers](#adblockers)**
 
@@ -58,6 +59,9 @@ If you would like to make a change or addition to the guidelines in this Wiki, p
 
 ## Edit Comments
 Regardless of what kind of edit you're submitting, always include in the comment field what you are doing and why. Bigger or more drastic changes will likely require longer comments, but simple changes likely won't need much. Also please remember to note what you are using as the source of your edit when appropriate. These notes will be helpful when considering further edits in addition to justifying your actions now to those who will be voting on it.
+
+## Low Effort Submissions
+Submissions of any kind may be rejected if voters deem them to be "low effort" even if it doesn't technically violate any guidelines and all of its information is correct. "Low effort" submissions appear rushed and often leave out information that is obvious or easily found. The reasoning behind rejection is that "low effort" submissions will take the same amount of time and effort for others to fix (if not more) as it would have taken the original contributor to make a complete submission in the first place. It will also often be faster and easier for the original contributor to cancel and redo their own submission than for somebody else to do it for them. "Low effort" submissions should not be confused with small edits, which are of course welcome on StashDB. Also, please see our related policy on [missing scene performers](https://github.com/stashapp/StashBox-Docs/wiki/Scenes#missing-scene-performers).
 
 ## Backlog Spreadsheet
 Not everything can be fixed directly from StashDB's UI. For these exceptions, we have a spreadsheet hosted on Google Sheets to log corrections until they can be handled at a later date. There are several pages in the backlog, so make sure you find the correct one. Its most common use right now is to log incorrect fingerprints.

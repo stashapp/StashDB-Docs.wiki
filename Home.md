@@ -22,6 +22,7 @@ The following sections are general advice and explanations for potentially confu
 * **[Joining Our Discord](#joining-our-discord)**
 * **[Accessing StashDB](#accessing-stashdb)**
 * **[Contributing to StashDB](#contributing-to-stashdb)**
+* **[Voting on StashDB](#voting-on-stashdb)**
 * **[Unconfirmed Guidelines](#unconfirmed-guidelines)**
 * **[Guideline Proposals](#guideline-proposals)**
 * **[Edit Comments](#edit-comments)**
@@ -47,6 +48,9 @@ You will need to create a StashDB account to access it from within Stash. Instru
 
 ## Contributing to StashDB
 Every StashDB account is able to submit fingerprints/hashes from within the Scene Tagger view of Stash. This does not require any additional permissions. However, if you would like to add or edit performers, scenes, studios, or tags, you will need to be granted additional privileges. Requesting edit access is not difficult. Detailed instructions can be found pinned to the **#stashbox-invites** channel on [Discord](#joining-our-discord). Please note that you will be expected to be reachable on Discord if you become an active contributor on StashDB. This is because there is no messaging or notification system from within StashDB at this time. If we cannot reach you over Discord, your edit rights may be revoked by an admin after repeated violations of our guidelines.
+
+## Voting on StashDB
+All edit submissions to StashDB will be subject to approval by the votes of other contributors. Voting rights will be granted automatically once you have 10 submissions approved. Edits considered non-destructive may be approved immediately if they receive three unanimous YES votes. They may also be rejected immediately with three unanimous NO votes. Destructive edits (Merge and Destroy requests, mostly) and non-unanimous vote totals will require a waiting period to pass before it is rejected or approved. This may be 3 days or 7 days, depending on the current vote total. Net totals of 0 votes will still be approved at the end of the waiting period for non-destructive edits but will be rejected for destructive edits. For more details on a particular edit, hovering your cursor over "Voting closes in X days" in the top right corner will show you if it will be rejected or approved with the current vote total as well as the exact day and time the voting period will end.
 
 ## Unconfirmed Guidelines
 Early on, many of this Wiki's sections will have this message at the bottom:

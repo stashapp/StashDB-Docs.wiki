@@ -32,10 +32,15 @@ The following sections are general advice and explanations for potentially confu
 The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
 - **[Duplicate Scenes](#duplicate-scenes)**
-- **[](#)**
+- **[PornHub Scenes](#pornhub-scenes)**
 
 ## Duplicate Scenes
 [Placeholder]
+
+_Unconfirmed guideline, subject to change pending formal approval._
+
+## PornHub Scenes
+Scenes from PornHub must be original content uploaded by verified creators. Scenes uploaded by a third party are not allowed. Trailers and abridged scenes from major studios are not allowed. Fan-created content like compilations or PMVs are not allowed.
 
 _Unconfirmed guideline, subject to change pending formal approval._
 

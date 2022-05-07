@@ -3,6 +3,7 @@
 In addition to the sidebar on the right, the links below will take you to the broad categories within the Tags page. Additional links to more specific sections will also be listed after the jump. The **Getting Started** section covers all subjects relating to tags, but is limited to advice and explanations. Firm guidelines that you are expected to follow are instead found in the links directly below it. These cover more specific situations within each subject than the **Getting Started** sections. Breaking them may risk rejected submissions. If you still have any questions, feel free to ask in the **#stashbox-general** or **#ministry-of-truth** channel on Discord.
 - **[Getting Started: Tags](#getting-started-tags)**
 - **[Assigning Tags](#assigning-tags)**
+- **[Creating Tags](#creating-tags)**
 - **[Editing Tags](#editing-tags)**
 - **[Merging Tags](#merging-tags)**
 
@@ -68,7 +69,25 @@ The following sections have been formally approved unless stated otherwise. Cont
 - **[]()**
 
 ## Priority Sources for Tags
-The primary source for manually curating a scene’s tags is the video itself. Other sources may be used as well, but the video supersedes any other conflicting sources. Order of authority for sources can be considered (from highest to lowest): the original video, official tube-site edits, trailers, screenshots, scraped tags, galleries, thumbnails, official descriptions, unofficial descriptions. Just be sure to mention in your edit comment what your source is, and try not to overrule a source with a higher level of authority than yours.
+The primary source for manually curating a scene’s tags is the video itself. Other sources may be used as well, but the video supersedes any other conflicting sources. Order of authority for sources can be considered (from highest to lowest): the original video, official tube-site edits, trailers, screenshots, scraped tags, galleries, thumbnails, official descriptions, unofficial descriptions. Just be sure to mention in your edit comment what your source is and try not to overrule a source with a higher level of authority than yours.
+
+_Unconfirmed guideline, subject to change pending formal approval._
+
+***
+
+# Creating Tags
+The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
+
+- **[New Tag Requirements](#new-tag-requirements)**
+- **[Check for Duplicate Tags](#check-for-duplicate-tags)**
+
+## New Tag Requirements
+New tags must have a clear, helpful, and distinctive usage for them to be eligible for creation. In other words, if your proposed tag is considered too vague, too niche, or too similar to other tags, it will be rejected by the voters. This of course is very subjective, but nearly everything involving tags will be subjective. New tags will also be considered more helpful if they can be [scraped from a studio source](#scraped-vs-manual-tags) already covered on StashDB. So be sure to [check for duplicate tags first](#check-for-duplicate-tags) and make your case to the voters in your [edit comment](#tag-edit-comments). [Adding a category](#assigning-tag-categories) wouldn't hurt either.
+
+_Unconfirmed guideline, subject to change pending formal approval._
+
+## Check for Duplicate Tags
+Tags that are considered too similar to existing tags on StashDB will be rejected. Be sure to search [StashDB's tag list](https://stashdb.org/tags) for similar terms and check tag descriptions to see how they compare to the intended usage of your new tag. Some crossover between tags is allowed, but tags require helpful distinctions between them. Also make sure your new tag's primary name and any aliases you've attached to it are not already used by another tag as an alias. Conflicting aliases will cause your submission to fail, even if it is approved by the voters. StashDB's tag search does not consider aliases at this time, so you'll need to be extra thorough.
 
 _Unconfirmed guideline, subject to change pending formal approval._
 

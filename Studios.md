@@ -14,13 +14,13 @@ The following sections are general advice and explanations for potentially confu
 - **[Check Image Size](#check-image-size)**
 
 ## Check Duplicate Studios
-[Placeholder]
+Before adding a new studio, make sure it doesn't already exist by searching [StashDB's list of studios](https://stashdb.org/studios). Additional search terms will expand the list of results on that page right now, so try to limit yourself to the most unique search term in your studio's name. Also, be aware of any of our other policies on [adding studios](#adding-studios) that may be relevant.
 
 ## Studio Edit Comments
-[Placeholder]
+Regardless of what kind of edit you're submitting, always include in the comment field what you are doing and why. Bigger or more drastic changes will likely require longer comments, but simple changes likely won't need much. Also please remember to note what you are using as the source of your edit when appropriate. These notes will be helpful when considering further edits in addition to justifying your actions now to those who will be voting on it.
 
 ## Check Image Size
-[Placeholder]
+Images uploaded to StashDB will be downscaled to no greater than 1280 pixels in either dimension. Due to a bug, PNGs will be converted to JPGs when downscaling. This means that studio images will lose any transparency they may have if it's over 1280 pixels tall or wide. Until this is fixed, please manually downscale transparent images to fit these size requirements before uploading them to StashDB.
 
 ***
 

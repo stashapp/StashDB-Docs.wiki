@@ -21,6 +21,8 @@ The following sections are general advice and explanations for potentially confu
 * **[What Makes StashDB Better?](#what-makes-stashdb-better)**
 * **[Joining Our Discord](#joining-our-discord)**
 * **[Accessing StashDB](#accessing-stashdb)**
+* **[Using StashDB](#using-stashdb)**
+* **[What's a StashID?](#whats-a-stashid)**
 * **[Contributing to StashDB](#contributing-to-stashdb)**
 * **[Voting on StashDB](#voting-on-stashdb)**
 * **[Asking for Votes](#asking-for-votes)**
@@ -46,6 +48,20 @@ The Stash Discord server is your best bet for finding help and resources relatin
 
 ## Accessing StashDB
 You will need to create a StashDB account to access it from within Stash. Instructions for creating an account and connecting it to Stash can only be found in [our Discord server](#joining-our-discord) at this time. Look for the pinned messages in the **#stashbox-invites** channel for detailed instructions.
+
+## Using StashDB
+The recommended method for pulling information from StashDB into your local Stash is through the Tagger view. The Tagger can be found on both the Scenes page and the Performers page by clicking on the double-label icon on the far right end of the toolbar near the top of the webpage. With the [Scene Tagger](https://github.com/stashapp/stash/blob/develop/ui/v2.5/src/docs/en/Tagger.md), you can match your scenes with StashDB entries by keyword or fingerprint, save that information to your scene including a link to StashDB called the StashID, and submit your fingerprints back to StashDB to help other users match their own scenes. Be sure to check out the "Scrape All" button (limited to one page at a time), the green checkmarks to customize which fields to overwrite, and the gear icon for additional settings. If you've already found your scene's entry on StashDB, you can paste the [StashID]() directly into the "Query" field to ensure an accurate match. See this [same link](https://github.com/stashapp/stash/blob/develop/ui/v2.5/src/docs/en/Tagger.md) embedded above for more details from Stash's in-app manual.
+
+The Performer Tagger works similarly. Don't miss the "Batch Add Performers" and "Batch Update Performers" buttons on the top right, with a "Show Configuration" link on the opposite side. Individual fields can be turned on and off for each scrape as well.
+
+The [Identify](https://github.com/stashapp/stash/blob/develop/ui/v2.5/src/docs/en/Identify.md) task can also pull scene info from StashDB. You can customize your settings beforehand, but this is a hands-off automated function unlike the Tagger views. There's no way to verify a match is correct before its info is saved locally. Because of this lack of manual verification, it does not submit your fingerprints to StashDB during this process. The Scene Tagger is still the only way to do this.
+
+Finally, if you have [edit access](#contributing-to-stashdb), you can add scenes and performers to StashDB by submitting drafts directly from within Stash. From within a scene's details page, click on the three vertical dots in the top right of the details pane and select the "Submit to Stash-Box" option. Clicking the "Submit" button in the resulting dialog box will save a draft to create that scene/performer on StashDB using the information you have saved locally. From the [Drafts](https://stashdb.org/drafts) page, you can make any necessary changes, leave an [edit comment](#edit-comments), and finally submit your draft to be [approved](#voting-on-stashdb) just like any other edit.
+
+## What's a StashID?
+A StashID is the unique identifier for an entry on StashDB. It can be found in the URL of a scene/performer/studio entry as the string of seemingly random numbers and letters at the end. StashIDs can be saved to your own scenes, performers, and studios in Stash when using the [Tagger view or Identify function](#using-stashdb) as well as a Stash-Box scraper. This links your local entries in Stash to their match on StashDB for future reference and scrapes.
+
+As there is no Studio Tagger or studio scraper support, the Scene Tagger view is currently the only way to attach a StashID to a locally saved studio. The Tagger will give you several options to choose from when it doesn't find a studio's StashID saved anywhere locally. From left to right, you can create a new studio with the suggested name and StashID (no other details are saved at this time), skip the studio field entirely, or attach the StashID to a studio you've already created. This last option will be selected automatically if a studio's primary name or an alias exactly match the name of the suggested studio on StashDB. Be sure to click the floppy disk icon to save your selected action, creating the new studio or attaching the StashID.
 
 ## Contributing to StashDB
 Every StashDB account is able to submit fingerprints/hashes from within the Scene Tagger view of Stash. This does not require any additional permissions. However, if you would like to add or edit performers, scenes, studios, or tags, you will need to be granted additional privileges. Requesting edit access is not difficult. Detailed instructions can be found pinned to the **#stashbox-invites** channel on [Discord](#joining-our-discord). Please note that you will be expected to be reachable on Discord if you become an active contributor on StashDB. This is because there is no messaging or notification system from within StashDB at this time. If we cannot reach you over Discord, your edit rights may be revoked by an admin after repeated violations of our guidelines.

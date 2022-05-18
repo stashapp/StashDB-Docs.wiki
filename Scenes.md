@@ -18,7 +18,7 @@ The following sections are general advice and explanations for potentially confu
 - **[Scene Edit Comments](#scene-edit-comments)**
 
 ## Check Duplicate Scenes
-[Placeholder]
+Before submitting a scene to StashDB, always check for duplicates first. Duplicates will [likely be rejected or removed](#duplicate-scenes). If you couldn't find a match through Stash's [Scene Tagger](https://github.com/stashapp/StashBox-Docs/wiki#using-stashdb), the easiest way to check is to rely on [PHash](https://github.com/stashapp/StashBox-Docs/wiki#whats-a-phash) detection when [submitting a draft](https://github.com/stashapp/StashBox-Docs/wiki#using-stashdb) to StashDB. Your draft edit will have a warning sign (⚠) at the top if your PHash matches existing scenes in the database. These are not always duplicate scenes and may be due to someone [submitting incorrect fingerprints](https://github.com/stashapp/StashBox-Docs/wiki#backlog-spreadsheet). Duplicates may also be found by searching for the title on StashDB or by filtering by studio on a performer's page. Also be aware that even if your scene isn't on StashDB yet, someone could have a pending edit to create the same scene. Best way to check for this is to click the favorite star (⭐) on the relevant studio or performer in your submission and [filter for favorites in pending scene creations](https://stashdb.org/edits?favorite=true&operation=create&status=pending&type=scene) on the Edits page.
 
 ## Check Scene Performers
 [Placeholder]
@@ -32,10 +32,16 @@ The following sections are general advice and explanations for potentially confu
 The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
 - **[Duplicate Scenes](#duplicate-scenes)**
+- **[Remasters, Rereleases, and Redistributions](#remasters-rereleases-and-redistributions)**
 - **[PornHub Scenes](#pornhub-scenes)**
 
 ## Duplicate Scenes
-[Placeholder]
+Exact duplicates should always be rejected or removed. Exceptions may be made for [remasters, rereleases, and redistributions](#remasters-rereleases-and-redistributions) in some cases. When deleting duplicate scenes, our preference is to keep the entry with the higher number of unique fingerprints and/or fingerprint submissions.
+
+_Unconfirmed guideline, subject to change pending formal approval._
+
+## Remasters, Rereleases, and Redistributions
+A remaster (higher quality release of an old scene by the same network/studio) is allowed when it has a unique scene entry on the studio website. Redistributions (cross-network releases) and rereleases (same network releases again) are allowed if the different releases feature different edits, as evidenced by significantly different durations and/or PHashes. Please see [this section](#preferred-scene-dates) on which release date to use in these situations.
 
 _Unconfirmed guideline, subject to change pending formal approval._
 

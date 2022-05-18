@@ -21,10 +21,10 @@ The following sections are general advice and explanations for potentially confu
 Before submitting a scene to StashDB, always check for duplicates first. Duplicates will [likely be rejected or removed](#duplicate-scenes). If you couldn't find a match through Stash's [Scene Tagger](https://github.com/stashapp/StashBox-Docs/wiki#using-stashdb), the easiest way to check is to rely on [PHash](https://github.com/stashapp/StashBox-Docs/wiki#whats-a-phash) detection when [submitting a draft](https://github.com/stashapp/StashBox-Docs/wiki#using-stashdb) to StashDB. Your draft edit will have a warning sign (⚠) at the top if your PHash matches existing scenes in the database. These are not always duplicate scenes and may be due to someone [submitting incorrect fingerprints](https://github.com/stashapp/StashBox-Docs/wiki#backlog-spreadsheet). Duplicates may also be found by searching for the title on StashDB or by filtering by studio on a performer's page. Also be aware that even if your scene isn't on StashDB yet, someone could have a pending edit to create the same scene. Best way to check for this is to click the favorite star (⭐) on the relevant studio or performer in your submission and [filter for favorites in pending scene creations](https://stashdb.org/edits?favorite=true&operation=create&status=pending&type=scene) on the Edits page.
 
 ## Check Scene Performers
-[Placeholder]
+When submitting a new scene, make sure that you are not [missing any performers](#missing-scene-performers). If they are listed on the studio page, in the title, or in the description, you will be expected to include them in your submission. Also make sure that none of your included performers link to [ambiguous performer entries](https://github.com/stashapp/StashBox-Docs/wiki/Performers#handling-ambiguous-performers). These are most often single-name performers with nothing in their disambiguation field. Both of these may put your scene creation at risk of being rejected.
 
 ## Scene Edit Comments
-[Placeholder]
+Regardless of what kind of edit you're submitting, always include in the comment field what you are doing and why. Bigger or more drastic changes will likely require longer comments, but simple changes likely won't need much. Also please remember to note what you are using as the source of your edit when appropriate. These notes will be helpful when considering further edits in addition to justifying your actions now to those who will be voting on it.
 
 ***
 

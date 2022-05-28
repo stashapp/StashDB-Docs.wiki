@@ -18,7 +18,7 @@ The following sections are general advice and explanations for potentially confu
 - **[Check Scene Performers](#check-scene-performers)**
   > **Find missing performers and avoid ambiguous entries.**
 - **[Scene Edit Comments](#scene-edit-comments)**
-  > **Say what you are doing, why you're doing it, and what you're sources are.**
+  > **Say what you're doing, why you're doing it, and what your sources are.**
 
 ## Check Duplicate Scenes
 > **Search using keywords, filters, and PHashes.**
@@ -31,7 +31,7 @@ Before submitting a scene to StashDB, always check for duplicates first. Duplica
 When submitting a new scene, make sure that you are not [missing any performers](#missing-scene-performers). If they are listed on the studio page, in the title, or in the description, you will be expected to include them in your submission. Also make sure that none of your included performers link to [ambiguous performer entries](https://github.com/stashapp/StashBox-Docs/wiki/Performers#handling-ambiguous-performers). These are most often single-name performers with nothing in their disambiguation field. Both of these may put your scene creation at risk of being rejected.
 
 ## Scene Edit Comments
-> **Say what you are doing, why you're doing it, and what you're sources are.**
+> **Say what you're doing, why you're doing it, and what your sources are.**
 
 Regardless of what kind of edit you're submitting, always include in the comment field what you are doing and why. Bigger or more drastic changes will likely require longer comments, but simple changes likely won't need much. Also please remember to note what you are using as the source of your edit when appropriate. These notes will be helpful when considering further edits in addition to justifying your actions now to those who will be voting on it.
 

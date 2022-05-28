@@ -80,7 +80,8 @@ Typically, asking on Discord for votes to approve your own edit is seen as impol
 
 ## Unconfirmed Guidelines
 Early on, many of this Wiki's sections will have this message at the bottom:
-> _Unconfirmed guideline, subject to change pending formal approval._
+
+_Unconfirmed guideline, subject to change pending formal approval._
 
 All this means is that the language has not been formally approved by the community in our **#stashbox-guidelines** channel on [Discord](#joining-our-discord) yet. Contributors are still expected to follow these unconfirmed guidelines, but should know that they are subject to change in the near future.
 
@@ -91,7 +92,7 @@ If you would like to make a change or addition to the guidelines in this Wiki, p
 Regardless of what kind of edit you're submitting, always include in the comment field what you are doing and why. Bigger or more drastic changes will likely require longer comments, but simple changes likely won't need much. Also please remember to note what you are using as the source of your edit when appropriate. These notes will be helpful when considering further edits in addition to justifying your actions now to those who will be voting on it.
 
 ## Low Effort Submissions
-Submissions of any kind may be rejected if voters deem them to be "low effort" even if it doesn't technically violate any other guidelines and all of its information is correct. "Low effort" submissions appear rushed and often leave out information that is obvious or easily found. The reasoning behind rejection is that "low effort" submissions will take the same amount of time and effort for others to fix (if not more) as it would have taken the original contributor to make a complete submission in the first place. It will also often be faster and easier for the original contributor to cancel and redo their own submission than for somebody else to do it for them. This may change if future software updates make correcting edits more convenient.
+Submissions of any kind may be rejected if voters deem them to be "low effort" even if it doesn't technically violate any other guidelines and all of its information is correct. "Low effort" submissions appear rushed and often leave out information that is obvious or easily found. The reasoning behind rejection is that "low effort" submissions will take the same amount of time and effort for others to fix (if not more) as it would have taken the original contributor to make a complete submission in the first place. It will also often be faster and easier for the original contributor to update or cancel and redo their own submission than for somebody else to do it for them.
 
 "Low effort" submissions should not be confused with small edits, which are of course welcome on StashDB. If you fear that your edit may appear incomplete to others and could be at risk of downvotes as a "low effort" submission, make sure you explain why your edit may look that way (performer not listed anywhere, couldn't find any details/photos for a performer, waiting for another edit to be approved before you can add something, etc.) Voters won't be inclined to downvote if you acknowledge and explain a sparse edit. Also, please see our related policy on [missing scene performers](https://github.com/stashapp/StashBox-Docs/wiki/Scenes#missing-scene-performers).
 

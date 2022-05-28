@@ -52,7 +52,7 @@ A remaster (higher quality release of an old scene by the same network/studio) i
 _Unconfirmed guideline, subject to change pending formal approval._
 
 ## PornHub Scenes
-Scenes from PornHub must be original content uploaded by verified creators. Scenes uploaded by a third party are not allowed. Trailers and abridged scenes from major studios are not allowed. Fan-created content like compilations or PMVs are not allowed.
+Scenes from PornHub must be original content uploaded by verified creators. Scenes uploaded by a third party are not allowed. Trailers and abridged scenes from major studios are not allowed. Fan-created content like compilations or PMVs are not allowed. Adding scenes with simply "PornHub" as the studio is not allowed. Scenes must use a [sub-studio for the content creator](https://github.com/stashapp/StashBox-Docs/wiki/Studios#amateur-studios) instead.
 
 _Unconfirmed guideline, subject to change pending formal approval._
 

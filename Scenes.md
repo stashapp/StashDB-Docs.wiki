@@ -14,19 +14,25 @@ In addition to the sidebar on the right, the links below will take you to the br
 The following sections are general advice and explanations for potentially confusing aspects in our database for scenes. Because they don't represent explicit decisions concerning database management or curation, they do not require formal approval.
 
 - **[Check Duplicate Scenes](#check-duplicate-scenes)**
-  - _Search using keywords, filters, and PHashes._
+  > **Search using keywords, filters, and PHashes.**
 - **[Check Scene Performers](#check-scene-performers)**
-  - _Find missing performers and avoid ambiguous entries._
+  > **Find missing performers and avoid ambiguous entries.**
 - **[Scene Edit Comments](#scene-edit-comments)**
-  - _Say what you are doing, why you're doing it, and what you're sources are._
+  > **Say what you are doing, why you're doing it, and what you're sources are.**
 
 ## Check Duplicate Scenes
+> **Search using keywords, filters, and PHashes.**
+
 Before submitting a scene to StashDB, always check for duplicates first. Duplicates will [likely be rejected or removed](#duplicate-scenes). If you couldn't find a match through Stash's [Scene Tagger](https://github.com/stashapp/StashBox-Docs/wiki#using-stashdb), the easiest way to check is to rely on [PHash](https://github.com/stashapp/StashBox-Docs/wiki#whats-a-phash) detection when [submitting a draft](https://github.com/stashapp/StashBox-Docs/wiki#using-stashdb) to StashDB. Your draft edit will have a warning sign (⚠) at the top if your PHash matches existing scenes in the database. These are not always duplicate scenes and may be due to someone [submitting incorrect fingerprints](https://github.com/stashapp/StashBox-Docs/wiki#backlog-spreadsheet). Duplicates may also be found by searching for the title on StashDB or by filtering by studio on a performer's page. Also be aware that even if your scene isn't on StashDB yet, someone could have a pending edit to create the same scene. Best way to check for this is to click the favorite star (⭐) on the relevant studio or performer in your submission and [filter for favorites in pending scene creations](https://stashdb.org/edits?favorite=true&operation=create&status=pending&type=scene) on the Edits page.
 
 ## Check Scene Performers
+> **Find missing performers and avoid ambiguous entries.**
+
 When submitting a new scene, make sure that you are not [missing any performers](#missing-scene-performers). If they are listed on the studio page, in the title, or in the description, you will be expected to include them in your submission. Also make sure that none of your included performers link to [ambiguous performer entries](https://github.com/stashapp/StashBox-Docs/wiki/Performers#handling-ambiguous-performers). These are most often single-name performers with nothing in their disambiguation field. Both of these may put your scene creation at risk of being rejected.
 
 ## Scene Edit Comments
+> **Say what you are doing, why you're doing it, and what you're sources are.**
+
 Regardless of what kind of edit you're submitting, always include in the comment field what you are doing and why. Bigger or more drastic changes will likely require longer comments, but simple changes likely won't need much. Also please remember to note what you are using as the source of your edit when appropriate. These notes will be helpful when considering further edits in addition to justifying your actions now to those who will be voting on it.
 
 ***
@@ -35,23 +41,29 @@ Regardless of what kind of edit you're submitting, always include in the comment
 The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
 - **[Duplicate Scenes](#duplicate-scenes)**
-  - _No exact duplicates, prefer to keep entries with more fingerprints._
+  > **No exact duplicates, prefer to keep entries with more fingerprints.**
 - **[Remasters, Rereleases, and Redistributions](#remasters-rereleases-and-redistributions)**
-  - _Remasters with unique studio pages and rereleases/redistributions with unique edits are allowed._
+  > **Remasters with unique studio pages and rereleases/redistributions with unique edits are allowed.**
 - **[PornHub Scenes](#pornhub-scenes)**
-  - _Must be original scenes made and uploaded by verified creators._
+  > **Must be original scenes made and uploaded by verified creators.**
 
 ## Duplicate Scenes
+> **No exact duplicates, prefer to keep entries with more fingerprints.**
+
 Exact duplicates should always be rejected or removed. Exceptions may be made for [remasters, rereleases, and redistributions](#remasters-rereleases-and-redistributions) in some cases. When deleting duplicate scenes, our preference is to keep the entry with the higher number of unique fingerprints and/or fingerprint submissions.
 
 _Unconfirmed guideline, subject to change pending formal approval._
 
 ## Remasters, Rereleases, and Redistributions
+> **Remasters with unique studio pages and rereleases/redistributions with unique edits are allowed.**
+
 A remaster (higher quality release of an old scene by the same network/studio) is allowed when it has a unique scene entry on the studio website. Redistributions (cross-network releases) and rereleases (same network releases again) are allowed if the different releases feature different edits, as evidenced by significantly different durations and/or PHashes. Please see [this section](#preferred-scene-dates) on which release date to use in these situations.
 
 _Unconfirmed guideline, subject to change pending formal approval._
 
 ## PornHub Scenes
+> **Must be original scenes made and uploaded by verified creators.**
+
 Scenes from PornHub must be original content uploaded by verified creators. Scenes uploaded by a third party are not allowed. Trailers and abridged scenes from major studios are not allowed. Fan-created content like compilations or PMVs are not allowed. Adding scenes with simply "PornHub" as the studio is not allowed. Scenes must use a [sub-studio for the content creator](https://github.com/stashapp/StashBox-Docs/wiki/Studios#amateur-studios) instead.
 
 _Unconfirmed guideline, subject to change pending formal approval._
@@ -62,16 +74,20 @@ _Unconfirmed guideline, subject to change pending formal approval._
 The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
 - **[Missing Scene Performers](#missing-scene-performers)**
-  - _Must include performers listed anywhere on linked webpages, including descriptions._
+  > **Must include performers listed anywhere on linked webpages, including descriptions.**
 - **[Ambiguous Scene Performers](#ambiguous-scene-performers)**
-  - _Must avoid ambiguous performer entries, creating new disambiguated entries when necessary._
+  > **Must avoid ambiguous performer entries, creating new disambiguated entries when necessary.**
 
 ## Missing Scene Performers
+> **Must include performers listed anywhere on linked webpages, including descriptions.**
+
 All active performers listed in the details, title, URL, or a linked webpage should be included when adding or editing a scene. This includes male performers in straight scenes. Please note in your edit comment why any performers are not included in your submission. Finding names for missing performers on recommended databases (IAFD, Data18, etc.) is greatly encouraged, but often not required.
 
 _Unconfirmed guideline, subject to change pending formal approval._
 
 ## Ambiguous Scene Performers
+> **Must avoid ambiguous performer entries, creating new disambiguated entries when necessary.**
+
 [Ambiguous performers](https://github.com/stashapp/StashBox-Docs/wiki/Performers#handling-ambiguous-performers) should not be added to a scene entry. You should always try to find a properly disambiguated performer entry for your scene. If no entry exists yet for your performer, you will need to create one.
 
 _Unconfirmed guideline, subject to change pending formal approval._
@@ -82,9 +98,11 @@ _Unconfirmed guideline, subject to change pending formal approval._
 The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
 - **[Preferred Scene Dates](#preferred-scene-dates)**
-  - _Earliest known release date, or closest approximate date._
+  > **Earliest known release date, or closest approximate date.**
 
 ## Preferred Scene Dates
+> **Earliest known release date, or closest approximate date.**
+
 The earliest known release date for a scene is always the preferred scene date. For remastered or re-distributed scenes, the earliest release date refers to the original scene's release and not the remastered or redistributed release. Approximate dates may be accepted if no exact release date can be sourced or verified.
 
 _Unconfirmed guideline, subject to change pending formal approval._
@@ -95,9 +113,11 @@ _Unconfirmed guideline, subject to change pending formal approval._
 The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
 - **[Preferred Scene Titles](#preferred-scene-titles)**
-  - _Original official scene titles are preferred._
+  > **Original official scene titles are preferred.**
 
 ## Preferred Scene Titles
+> **Original official scene titles are preferred.**
+
 Original scene titles provided by the official studio website are always the preferred scene title. Scene titles that have been modified by the studio after its original release should not be used as the scene title on StashDB.
 
 _Unconfirmed guideline, subject to change pending formal approval._
@@ -108,9 +128,11 @@ _Unconfirmed guideline, subject to change pending formal approval._
 The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
 - **[Full DVD Entries](#full-dvd-entries)**
-  - _Full movies only allowed for JAV releases or western releases available directly from official studio websites._
+  > **Full movies only allowed for JAV releases or western releases available directly from official studio websites.**
 
 ## Full DVD Entries
+> **Full movies only allowed for JAV releases or western releases available directly from official studio websites.**
+
 Scene entries that represent full movies are only accepted in limited circumstances. Full movies that only have retailers (Adult DVD Empire, Hot Movies, etc.) or databases (IAFD, Data18, etc.) as their source will not be accepted. JAV movies have been granted an exception for now since they come almost exclusively as full movie downloads instead of split scenes. Exceptions may be granted for full movies that have an official studio website as its source that provides downloads of the full movie as a single file, but this is not guaranteed. We still ask that you hold off until further software developments can be made to better support movies in StashDB.
 
 _Unconfirmed guideline, subject to change pending formal approval._

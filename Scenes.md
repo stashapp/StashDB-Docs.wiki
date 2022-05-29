@@ -20,6 +20,8 @@ The following sections are general advice and explanations for potentially confu
 - **[Scene Edit Comments](#scene-edit-comments)**
   > **Say what you're doing, why you're doing it, and what your sources are.**
 
+***
+
 ## Check Duplicate Scenes
 > **Search using keywords, filters, and PHashes.**
 
@@ -46,6 +48,8 @@ The following sections have been formally approved unless stated otherwise. Cont
   > **Remasters with unique studio pages and rereleases/redistributions with unique edits are allowed.**
 - **[PornHub Scenes](#pornhub-scenes)**
   > **Must be original scenes made and uploaded by verified creators.**
+
+***
 
 ## Duplicate Scenes
 > **No exact duplicates, prefer to keep entries with more fingerprints.**
@@ -78,6 +82,8 @@ The following sections have been formally approved unless stated otherwise. Cont
 - **[Ambiguous Scene Performers](#ambiguous-scene-performers)**
   > **Must avoid ambiguous performer entries, creating new disambiguated entries when necessary.**
 
+***
+
 ## Missing Scene Performers
 > **Must include performers listed anywhere on linked webpages, including descriptions.**
 
@@ -100,6 +106,8 @@ The following sections have been formally approved unless stated otherwise. Cont
 - **[Preferred Scene Dates](#preferred-scene-dates)**
   > **Earliest known release date, or closest approximate date.**
 
+***
+
 ## Preferred Scene Dates
 > **Earliest known release date, or closest approximate date.**
 
@@ -115,6 +123,8 @@ The following sections have been formally approved unless stated otherwise. Cont
 - **[Preferred Scene Titles](#preferred-scene-titles)**
   > **Original official scene titles are preferred.**
 
+***
+
 ## Preferred Scene Titles
 > **Original official scene titles are preferred.**
 
@@ -129,6 +139,8 @@ The following sections have been formally approved unless stated otherwise. Cont
 
 - **[Full DVD Entries](#full-dvd-entries)**
   > **Full movies only allowed for JAV releases or western releases available directly from official studio websites.**
+
+***
 
 ## Full DVD Entries
 > **Full movies only allowed for JAV releases or western releases available directly from official studio websites.**

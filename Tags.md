@@ -34,6 +34,8 @@ The following sections are general advice and explanations for potentially confu
 - **[Assigning Tag Categories](#assigning-tag-categories)**
   > **If the tag you're editing doesn't have a category yet, add one yourself even if you have to guess to mark it as "sorted".**
 
+***
+
 ## Picking Tags for a Scene
 > **Start small with "important" tags first, expand as you get more familiar with StashDB's list.**
 
@@ -100,9 +102,13 @@ If the tag you're editing doesn't have a category yet, try to assign one in the 
 The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
 - **[Priority Sources for Tags](#priority-sources-for-tags)**
-- **[]()**
+  > **From highest to lowest: original video, official tube-site edits, trailers, screenshots, scraped tags, galleries, thumbnails, official descriptions, unofficial descriptions.**
+
+***
 
 ## Priority Sources for Tags
+> **From highest to lowest: original video, official tube-site edits, trailers, screenshots, scraped tags, galleries, thumbnails, official descriptions, unofficial descriptions.**
+
 The primary source for manually curating a scene’s tags is the video itself. Other sources may be used as well, but the video supersedes any other conflicting sources. Order of authority for sources can be considered (from highest to lowest): the original video, official tube-site edits, trailers, screenshots, scraped tags, galleries, thumbnails, official descriptions, unofficial descriptions. Just be sure to mention in your edit comment what your source is and try not to overrule a source with a higher level of authority than yours.
 
 _Unconfirmed guideline, subject to change pending formal approval._
@@ -113,14 +119,22 @@ _Unconfirmed guideline, subject to change pending formal approval._
 The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
 - **[New Tag Requirements](#new-tag-requirements)**
+  > **Must have a clear, helpful, and distinctive usage. Tags that can be scraped from somewhere are considered more helpful.**
 - **[Check for Duplicate Tags](#check-for-duplicate-tags)**
+  > **Search StashDB for similar terms, check tag descriptions and aliases to avoid overlap.**
+
+***
 
 ## New Tag Requirements
+> **Must have a clear, helpful, and distinctive usage. Tags that can be scraped from somewhere are considered more helpful.**
+
 New tags must have a clear, helpful, and distinctive usage for them to be eligible for creation. In other words, if your proposed tag is considered too vague, too niche, or too similar to other tags, it will be rejected by the voters. This of course is very subjective, but nearly everything involving tags will be subjective. New tags will also be considered more helpful if they can be [scraped from a studio source](#scraped-vs-manual-tags) already covered on StashDB. So be sure to [check for duplicate tags first](#check-for-duplicate-tags) and make your case to the voters in your [edit comment](#tag-edit-comments). [Adding a category](#assigning-tag-categories) wouldn't hurt either.
 
 _Unconfirmed guideline, subject to change pending formal approval._
 
 ## Check for Duplicate Tags
+> **Search StashDB for similar terms, check tag descriptions and aliases to avoid overlap.**
+
 Tags that are considered too similar to existing tags on StashDB will be rejected. Be sure to search [StashDB's tag list](https://stashdb.org/tags) for similar terms and check tag descriptions to see how they compare to the intended usage of your new tag. Some crossover between tags is allowed, but tags require helpful distinctions between them. Also make sure your new tag's primary name and any aliases you've attached to it are not already used by another tag as an alias. Conflicting aliases will cause your submission to fail, even if it is approved by the voters. StashDB's tag search does not consider aliases at this time, so you'll need to be extra thorough.
 
 _Unconfirmed guideline, subject to change pending formal approval._
@@ -138,9 +152,13 @@ The following sections have been formally approved unless stated otherwise. Cont
 The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
 - **[Merging Sorted Tags](#merging-sorted-tags)**
-- **[]()**
+  > **"Sorted" tags (already has category/description) shouldn't be considered eligible to be deleted or merged. Ask on Discord first if you think you've found an exception.**
+
+***
 
 ## Merging Sorted Tags
+> **"Sorted" tags (already has category/description) shouldn't be considered eligible to be deleted or merged. Ask on Discord first if you think you've found an exception.**
+
 If a tag has already been assigned a description, then it has already been organized by another editor. These can be considered ["sorted" tags](#sorted-vs-unsorted-tags). It could be used as a merge target, but shouldn't be considered eligible to be deleted or merged into something else at this time. If you feel you've found an exception to this, please ask in the **#ministry-of-truth** channel on Discord first.
 
 _Unconfirmed guideline, subject to change pending formal approval._

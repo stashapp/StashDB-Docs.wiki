@@ -13,7 +13,7 @@ The following sections are general advice and explanations for potentially confu
 - **[Studio Edit Comments](#studio-edit-comments)**
   > **Say what you're doing, why you're doing it, and what your sources are.**
 - **[Check Image Size](#check-image-size)**
-  > **Large images (greater than 1280px in either dimension) automatically downscaled to JPGs, removing transparency from PNGs.**
+  > **Large images (greater than 1280px in either dimension) are automatically downscaled, which may remove transparency from PNGs.**
 
 ***
 
@@ -28,9 +28,9 @@ Before adding a new studio, make sure it doesn't already exist by searching [Sta
 Regardless of what kind of edit you're submitting, always include in the comment field what you are doing and why. Bigger or more drastic changes will likely require longer comments, but simple changes likely won't need much. Also please remember to note what you are using as the source of your edit when appropriate. These notes will be helpful when considering further edits in addition to justifying your actions now to those who will be voting on it.
 
 ## Check Image Size
-> **Large images (greater than 1280px in either dimension) automatically downscaled to JPGs, removing transparency from PNGs.**
+> **Large images (greater than 1280px in either dimension) are automatically downscaled, which may remove transparency from PNGs.**
 
-Images uploaded to StashDB will be downscaled to no greater than 1280 pixels in either dimension. Due to a bug, PNGs will be converted to JPGs when downscaling. This means that studio images will lose any transparency they may have if it's over 1280 pixels tall or wide. Until this is fixed, please manually downscale transparent images to fit these size requirements before uploading them to StashDB.
+Images uploaded to StashDB will be downscaled to no greater than 1280 pixels in either dimension. Due to an old bug, PNGs may be converted to JPGs when downscaling. This means that studio images might lose any transparency they may have if it's over 1280 pixels tall or wide. Until this is fixed, you may need to manually downscale transparent images to fit these size requirements before uploading them to StashDB.
 
 ***
 

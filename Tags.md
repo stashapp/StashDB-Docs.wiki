@@ -1,5 +1,3 @@
-***
-
 In addition to the sidebar on the right, the links below will take you to the broad categories within the Tags page. Additional links to more specific sections will also be listed after the jump. The **Getting Started** section covers all subjects relating to tags, but is limited to advice and explanations. Firm guidelines that you are expected to follow are instead found in the links directly below it. These cover more specific situations within each subject than the **Getting Started** sections. Breaking them may risk rejected submissions. If you still have any questions, feel free to ask in the **#stashbox-general** or **#ministry-of-truth** channel on Discord.
 - **[Getting Started: Tags](#getting-started-tags)**
 - **[Assigning Tags](#assigning-tags)**

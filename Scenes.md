@@ -121,6 +121,8 @@ The following sections have been formally approved unless stated otherwise. Cont
 
 - **[Preferred Scene Titles](#preferred-scene-titles)**
   > **Original official scene titles are preferred.**
+- **[Preferred Title Language](#preferred-title-language)**
+  > **English titles are preferred when provided by official website.**
 
 ***
 
@@ -130,6 +132,26 @@ The following sections have been formally approved unless stated otherwise. Cont
 Original scene titles provided by the official studio website are always the preferred scene title. Scene titles that have been modified by the studio after its original release should not be used as the scene title on StashDB.
 
 _Unconfirmed guideline, subject to change pending formal approval._
+
+## Preferred Title Language
+> **English titles are preferred when provided by official website.**
+
+Some studios offer multiple language options on their official website. In these situations, the English versions of scene titles and descriptions are preferred for StashDB. If there is no official English translation available, the next best option is the original language.
+
+***
+
+# Scene Descriptions
+The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
+
+- **[Preferred Description Language](#preferred-description-language)**
+  > **English description are preferred when provided by official website.**
+
+***
+
+## Preferred Description Language
+> **English description are preferred when provided by official website.**
+
+Some studios offer multiple language options on their official website. In these situations, the English versions of scene titles and descriptions are preferred for StashDB. If there is no official English translation available, the next best option is the original language.
 
 ***
 

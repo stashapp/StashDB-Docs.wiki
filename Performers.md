@@ -1,6 +1,7 @@
 In addition to the sidebar on the right, the links below will take you to the broad categories within the Performers page. Additional links to more specific sections will also be listed after the jump. The **Getting Started** section covers all subjects relating to performers, but is limited to advice and explanations. Firm guidelines that you are expected to follow are instead found in the links directly below it. These cover more specific situations within each subject than the **Getting Started** sections. Breaking them may risk rejected submissions. If you still have any questions, feel free to ask in the **#stashbox-general** or **#ministry-of-truth** channel on Discord.
 - **[Getting Started: Performers](#getting-started-performers)**
 - **[Performer Images](#performer-images)**
+- **[Performer Names and Aliases](#performer-names-and-aliases)**
 
 ***
 
@@ -19,6 +20,8 @@ The following sections are general advice and explanations for potentially confu
   > **Variety is encouraged, allowing for different user preferences and easier identification from throughout a performer's career.**
 - **[Performer Edit Comments](#performer-edit-comments)**
   > **Say what you're doing, why you're doing it, and what your sources are.**
+- **[Check Suspicious Names and Aliases](#check-suspicious-names-and-aliases)**
+  > **Exercise caution with odd looking aliases, particularly those listed on FreeOnes.**
 
 ***
 
@@ -51,6 +54,14 @@ A variety of performer images is welcomed and encouraged. This includes differen
 > **Say what you're doing, why you're doing it, and what your sources are.**
 
 Regardless of what kind of edit you're submitting, always include in the comment field what you are doing and why. Bigger or more drastic changes will likely require longer comments, but simple changes likely won't need much. Also please remember to note what you are using as the source of your edit when appropriate. These notes will be helpful when considering further edits in addition to justifying your actions now to those who will be voting on it.
+
+
+## Check Suspicious Names and Aliases
+> **Exercise caution with odd looking aliases, particularly those listed on FreeOnes.**
+
+Not all names and aliases listed on external sources are appropriate on StashDB. Aliases must have been used as an official adult credit somewhere to be eligible as a name or alias on StashDB. This disallows legal names in almost all instances. Please see [the relevant section of these guidelines](#eligible-performer-aliases) for more details on alias requirements.
+
+FreeOnes often uses false primary names for obscure performers as well as suspected legal names as aliases. Because FreeOnes disallows single name performers, some contributors bypass the limitation by fabricating longer names for single name performers. These usually consist of two single name aliases merged into one. FreeOnes will often list suspected legal names of performers. They are not always accurate and they are not always used publicly by the performer. These names are usually very different from the performer's other listed aliases and from typical adult performer names in general, especially when they include middle names. Be skeptical of any FreeOnes name that isn't listed anywhere else, especially if it's a combination of other aliases or if it doesn't seem like a typical adult stage name.
 
 ***
 
@@ -109,5 +120,44 @@ _Unconfirmed guideline, subject to change pending formal approval._
 > **Images with explicit sex acts should be cropped if possible, rejected or removed if better images are available.**
 
 Images that contain explicit sex acts should be removed as "low quality" if better alternative images are available for the performer. Sometimes, these images can be cropped to remove hardcore content with your choice of image editing software.
+
+_Unconfirmed guideline, subject to change pending formal approval._
+
+***
+
+# Performer Names and Aliases
+The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
+
+- **[Preferred Performer Names](#preferred-performer-names)**
+  > **Prefer unique names over commonly used aliases, but otherwise no hard rules only suggestions.**
+- **[Eligible Performer Aliases](#eligible-performer-aliases)**
+  > **Must have be used as an official adult credit, no legal names allowed except when a stage name is also their given name.**
+- **[Disambiguation Formatting](#disambiguation-formatting)**
+  > **Summary.**
+
+***
+
+## Preferred Performer Names
+> **Prefer unique names over commonly used aliases, but otherwise no hard rules only suggestions.**
+
+There are no hard guidelines for choosing primary performer names at this time. However, more unique aliases are almost always preferred over common single word names like "Lola" or "Tony". The following should also be taken into consideration: most frequently used alias, most famous/popular alias, most commonly used name on other databases like IAFD, and alias currently/recently preferred by the performer (often determined by social media profiles).
+
+Also be aware that names are only eligible to be primary names if they've been used as an official adult credit, following the same requirements as [eligible performer aliases](#eligible-performer-aliases).
+
+_Unconfirmed guideline, subject to change pending formal approval._
+
+## Eligible Performer Aliases
+> **Must have be used as an official adult credit, no legal names allowed except when a stage name is also their given name.**
+
+Performer aliases must be names that have been used as official credits in an adult video performance. They do not have to be names used as performance aliases in a scene already listed on StashDB. This means that names that have been used professionally in non-adult mainstream performances, listed in credits or bylines as a writer or author, used on public social media accounts, or listed in news articles are not eligible to be listed on StashDB unless they've also been used as an official adult credit.
+
+This also means that outside of the rare occasion of someone regularly using their given name instead of a stage name, **legal names are not allowed anywhere on StashDB**.
+
+_Unconfirmed guideline, subject to change pending formal approval._
+
+## Disambiguation Formatting
+> **Summary.**
+
+Placeholder description, ask on Discord.
 
 _Unconfirmed guideline, subject to change pending formal approval._

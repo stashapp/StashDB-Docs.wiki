@@ -87,7 +87,7 @@ _Unconfirmed guideline, subject to change pending formal approval._
 The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
 
 - **[Seasonal Logos](#seasonal-logos)**
-  > **No studios that repeatedly violate the consent of performers, including "Girls Do Porn" and its spin-off "Girls Do Toys".**
+  > **Temporary seasonal logos should not be used when a more permanent variation is available.**
 
 ***
 

@@ -2,6 +2,7 @@ In addition to the sidebar on the right, the links below will take you to the br
 
 - **[Getting Started: Studios](#getting-started-studios)**
 - **[Adding Studios](#adding-studios)**
+- **[Studio Images](#studio-images)**
 
 ***
 
@@ -79,3 +80,18 @@ _Unconfirmed guideline, subject to change pending formal approval._
 Older studios are currently allowed on StashDB only in limited circumstances. Studios and scenes that pre-date digital distribution where content is only available as rips of home video releases or third party resellers are not allowed on StashDB at this time. This includes content that can only be sourced from marketplaces that sell digital scenes and movies like Adult DVD Empire or Hot Movies. At this time, all professional scenes and studios must be available digitally from an official studio website or network. The reasoning for this is due to a desire to move slowly with this content, so it may change in the future. Please also see our policy on [full movie scene entries](https://github.com/stashapp/StashBox-Docs/wiki/Scenes#full-dvd-entries).
 
 _Unconfirmed guideline, subject to change pending formal approval._
+
+***
+
+# Studio Images
+The following sections have been formally approved unless stated otherwise. Contributors are still expected to follow any unconfirmed guidelines, but should know that they are subject to change in the near future. Failure to follow any of these guidelines may result in rejected submissions.
+
+- **[Seasonal Logos](#seasonal-logos)**
+  > **No studios that repeatedly violate the consent of performers, including "Girls Do Porn" and its spin-off "Girls Do Toys".**
+
+***
+
+## Seasonal Logos
+> **Temporary seasonal logos should not be used when a more permanent variation is available.**
+
+Occasionally, studio websites will temporarily change their logo for a particular event or cause. Examples include Halloween, Pride Month, some kind of awareness/fundraising campaign, etc. These temporary logos should not be used as the primary logo on StashDB when a more recent and permanent variation is available. If a non-seasonal image cannot be found on the current studio website, the Wayback Machine and any other external sources should be checked first before using the seasonal variation as a placeholder.

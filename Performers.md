@@ -80,6 +80,8 @@ The following sections have been formally approved unless stated otherwise. Cont
   > **Images with multiple performers should be cropped if possible, rejected or removed if better images are available.**
 - **[Hardcore Performer Images](#hardcore-performer-images)**
   > **Images with explicit sex acts should be cropped if possible, rejected or removed if better images are available.**
+- **[BDSM Performer Images](#bdsm-performer-images)**
+  > **Images showing extreme BDSM practices should be cropped if possible, rejected or removed if better images are available.**
 
 ***
 
@@ -122,6 +124,11 @@ _Unconfirmed guideline, subject to change pending formal approval._
 Images that contain explicit sex acts should be removed as "low quality" if better alternative images are available for the performer. Sometimes, these images can be cropped to remove hardcore content with your choice of image editing software.
 
 _Unconfirmed guideline, subject to change pending formal approval._
+
+## BDSM Performer Images
+> **Images showing extreme BDSM practices should be cropped if possible, rejected or removed if better images are available.**
+
+Images that contain explicit or extreme BDSM practices should be removed as "low quality" if better alternative images are available for the performer. Images could qualify for removal if they show severe contortions or possible injury to the body. Sometimes, these images can be cropped to remove explicit content with your choice of image editing software.
 
 ***
 

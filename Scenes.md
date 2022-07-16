@@ -80,6 +80,8 @@ The following sections have been formally approved unless stated otherwise. Cont
   > **Must include performers listed anywhere on linked webpages, including descriptions.**
 - **[Ambiguous Scene Performers](#ambiguous-scene-performers)**
   > **Must avoid ambiguous performer entries, creating new disambiguated entries when necessary.**
+- **[Preferred Scene Aliases](#preferred-scene-aliases)**
+  > **Should be the name officially credited to the performer at the time of release.**
 
 ***
 
@@ -96,6 +98,11 @@ _Unconfirmed guideline, subject to change pending formal approval._
 [Ambiguous performers](https://github.com/stashapp/StashBox-Docs/wiki/Performers#handling-ambiguous-performers) should not be added to a scene entry. You should always try to find a properly disambiguated performer entry for your scene. If no entry exists yet for your performer, you will need to create one.
 
 _Unconfirmed guideline, subject to change pending formal approval._
+
+## Preferred Scene Aliases
+> **Should be the name officially credited to the performer at the time of release.**
+
+The scene alias can be entered into the field immediately to the right of the performer in the scene edit form. This should be used for whatever name was used as the performer's official credit at the time of release from the original source. It should not be used for character names unless it also serves as the performer's official credit. To be clear, contributors aren't expected to consult the Wayback Machine to verify every single scene alias in their submissions. Whatever the studio link currently lists is usually a reliable default, but editors should try to use the correct name for this field when there's a discrepancy in the description, on the scene cover, in IAFD credits, etc.
 
 ***
 

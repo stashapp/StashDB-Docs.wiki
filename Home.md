@@ -33,6 +33,8 @@ The following sections are general advice and explanations for potentially confu
   > **Unique ID for entries in StashDB, found at the end of URLs and saved to Stash after a match.**
 * **[Contributing to StashDB](#contributing-to-stashdb)**
   > **Submitting fingerprints is possible with every account, but any other edit/submission requires permissions granted through Discord.**
+* **[Bulk Edits](#bulk-edits)**
+  > **Big projects that require a large number of edits should be pitched on Discord first for approval.**
 * **[Voting on StashDB](#voting-on-stashdb)**
   > **Different voting thresholds apply to destructive vs. non-destructive edits. Voting rights granted automatically after 10 approved submissions.**
 * **[Asking for Votes](#asking-for-votes)**
@@ -53,7 +55,7 @@ The following sections are general advice and explanations for potentially confu
 ## What is StashDB?
 > **Our shared database of scene, performer, and studio metadata. Does not host video files or unofficial download links.**
 
-StashDB is our shared public instance of the Stash-Box software. It hosts information about a wide variety of scenes, studios, and performers that can be easily pulled into your own installation of Stash. It does not host any video files or link to any unofficial downloads. Very few users will have reason to host or install a Stash-Box instance themselves, so if you're confused by the terminology just focus on [linking StashDB to your local installation of Stash](#accessing-stashdb). Detailed instructions for connecting to StashDB can be found in the pinned messages of our **#stashbox-invites** channel on [Discord](#joining-our-discord).
+StashDB is our shared public instance of the Stash-Box software. It hosts information about a wide variety of scenes, studios, and performers that can be easily pulled into your own installation of Stash. It does not host any video files or link to any unofficial downloads. Very few users will have reason to host or install a Stash-Box instance themselves, so if you're confused by the terminology just focus on [linking StashDB to your local installation of Stash](#accessing-stashdb). Detailed instructions for connecting to StashDB can be found in the pinned messages of our **#stashdb-invites** channel on [Discord](#joining-our-discord).
 
 ## What Makes StashDB Better?
 > **Full integration with Stash and improved scene matching using various fingerprints (PHashes).**
@@ -72,7 +74,7 @@ The Stash Discord server is your best bet for finding help and resources relatin
 ## Accessing StashDB
 > **Must create an account, details found on Discord.**
 
-You will need to create a StashDB account to access it from within Stash. Instructions for creating an account and connecting it to Stash can only be found in [our Discord server](#joining-our-discord) at this time. Look for the pinned messages in the **#stashbox-invites** channel for detailed instructions.
+You will need to create a StashDB account to access it from within Stash. Instructions for creating an account and connecting it to Stash can only be found in [our Discord server](#joining-our-discord) at this time. Look for the pinned messages in the **#stashdb-invites** channel for detailed instructions.
 
 ## Using StashDB
 > **Tagger Views are recommended for pulling info from StashDB, Identify task is faster but less accurate.**
@@ -102,7 +104,12 @@ As there is no Studio Tagger or studio scraper support, the Scene Tagger view is
 ## Contributing to StashDB
 > **Submitting fingerprints is possible with every account, but any other edit/submission requires permissions granted through Discord.**
 
-Every StashDB account is able to submit fingerprints/hashes from within the Scene Tagger view of Stash. This does not require any additional permissions. However, if you would like to add or edit performers, scenes, studios, or tags, you will need to be granted additional privileges. Requesting edit access is not difficult. Detailed instructions can be found pinned to the **#stashbox-invites** channel on [Discord](#joining-our-discord). Please note that you will be expected to be reachable on Discord if you become an active contributor on StashDB. This is because there is no messaging or notification system from within StashDB at this time. If we cannot reach you over Discord, your edit rights may be revoked by an admin after repeated violations of our guidelines.
+Every StashDB account is able to submit fingerprints/hashes from within the Scene Tagger view of Stash. This does not require any additional permissions. However, if you would like to add or edit performers, scenes, studios, or tags, you will need to be granted additional privileges. Requesting edit access is not difficult. Detailed instructions can be found pinned to the **#stashdb-invites** channel on [Discord](#joining-our-discord). Please note that you will be expected to be reachable on Discord if you become an active contributor on StashDB. This is because there is no messaging or notification system from within StashDB at this time. If we cannot reach you over Discord, your edit rights may be revoked by an admin after repeated violations of our guidelines.
+
+## Bulk Edits
+> **Big projects that require a large number of edits should be pitched on Discord first for approval.**
+
+Any projects that would affect a large amount of data on StashDB and/or require a high volume of individual edits will need to be approved on Discord first by dropping a question in the **#stashdb-general** channel. If it's in line with the guidelines already established on this Wiki, than a simple "heads up" before starting may be all that is needed from you. More drastic changes may require formal approval as a [guideline proposal](#guideline-proposals) in the **#stashdb-guidelines** channel on Discord. Projects that would add more than a few dozen edits into the queue at a time may need to be broken up into smaller chunks. All of these points apply to both manual submissions and automated submissions.
 
 ## Voting on StashDB
 > **Different voting thresholds apply to destructive vs. non-destructive edits. Voting rights granted automatically after 10 approved submissions.**
@@ -116,7 +123,7 @@ The ABSTAIN option is only used if you would like to remove your YES or NO vote 
 ## Asking for Votes
 > **Asking on Discord is discouraged unless the edit needs to be approved before additional edits can be submitted.**
 
-Typically, asking on Discord for votes to approve your own edit is seen as impolite. Many see it as similar to jumping to the front of the line instead of waiting your turn. There are exceptions to this though. Often edits act as "blockers" to other edits. Maybe someone has a scene they want to add to StashDB, but they need a performer or studio to be approved first before they can be attached to the scene submission. The performer/studio submission is considered a "blocker" to the scene submission, so it would be appropriate to ask in the **#stashbox-general** channel on [Discord](#joining-our-discord) to expedite its approval. In cases like these, longer approval times actually do inconvenience the contributor where waiting on typical edits would not.
+Typically, asking on Discord for votes to approve your own edit is seen as impolite. Many see it as similar to jumping to the front of the line instead of waiting your turn. There are exceptions to this though. Often edits act as "blockers" to other edits. Maybe someone has a scene they want to add to StashDB, but they need a performer or studio to be approved first before they can be attached to the scene submission. The performer/studio submission is considered a "blocker" to the scene submission, so it would be appropriate to ask in the **#stashdb-general** channel on [Discord](#joining-our-discord) to expedite its approval. In cases like these, longer approval times actually do inconvenience the contributor where waiting on typical edits would not.
 
 ## Unconfirmed Guidelines
 > **Still expected to be followed but subject to change pending formal approval.**
@@ -125,12 +132,12 @@ Early on, many of this Wiki's sections will have this message at the bottom:
 
 _Unconfirmed guideline, subject to change pending formal approval._
 
-All this means is that the language has not been formally approved by the community in our **#stashbox-guidelines** channel on [Discord](#joining-our-discord) yet. Contributors are still expected to follow these unconfirmed guidelines, but should know that they are subject to change in the near future.
+All this means is that the language has not been formally approved by the community in our **#stashdb-guidelines** channel on [Discord](#joining-our-discord) yet. Contributors are still expected to follow these unconfirmed guidelines, but should know that they are subject to change in the near future.
 
 ## Guideline Proposals
 > **Changes to guidelines require formal approval, so ask about it on Discord first.**
 
-If you would like to make a change or addition to the guidelines in this Wiki, please ask about your idea in our **#ministry-of-truth** channel on [Discord](#joining-our-discord) first. If your suggestion gains traction there, a formal proposal will need to be approved by the community in the **#stashbox-guidelines** channel. Only users with elevated Discord roles will be able to post proposals there.
+If you would like to make a change or addition to the guidelines in this Wiki, please ask about your idea in our **#ministry-of-truth** channel on [Discord](#joining-our-discord) first. If your suggestion gains traction there, a formal proposal will need to be approved by the community in the **#stashdb-guidelines** channel. Only users with elevated Discord roles will be able to post proposals there.
 
 ## Edit Comments
 > **Say what you're doing, why you're doing it, and what your sources are.**

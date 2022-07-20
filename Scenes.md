@@ -5,6 +5,7 @@ In addition to the sidebar on the right, the links below will take you to the br
 - **[Scene Performers](#scene-performers)**
 - **[Scene Dates](#scene-dates)**
 - **[Scene Titles](#scene-titles)**
+- **[Scene Descriptions](#scene-descriptions)**
 - **[Movies / DVDs](#movies--dvds)**
 
 ***

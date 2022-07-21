@@ -75,7 +75,7 @@ The following sections have been formally approved unless stated otherwise. Cont
 - **[Performer Placeholder Images](#performer-placeholder-images)**
   > **Anonymous placeholder images should be rejected or removed.**
 - **[Performer Watermarks / Logos](#performer-watermarks--logos)**
-  > **Images with watermarks or logos should be cropped if possible, rejected or removed if better images are available.**
+  > **It is recommended to edit watermarks or logos out of performer images if possible, but not required.**
 - **[Multi-Performer Images](#multi-performer-images)**
   > **Images with multiple performers should be cropped if possible, rejected or removed if better images are available.**
 - **[Hardcore Performer Images](#hardcore-performer-images)**
@@ -105,11 +105,9 @@ _Unconfirmed guideline, subject to change pending formal approval._
 Studios will often use anonymous placeholder images when they don't have anything else for a performer. These placeholder images should not be added to StashDB and any existing placeholders should be removed, even if they are the only images available for a performer. When imported into Stash, they can trick filters into thinking a performer has an image attached even though that image is functionally useless.
 
 ## Performer Watermarks / Logos
-> **Images with watermarks or logos should be cropped if possible, rejected or removed if better images are available.**
+> **It is recommended to edit watermarks or logos out of performer images if possible, but not required.**
 
-Images that contain watermarks or studio logos should be removed as "low quality" if better images are already available for a performer. Sometimes, these images can be cropped to remove unwanted watermarks or logos with your choice of image editing software.
-
-_Unconfirmed guideline, subject to change pending formal approval._
+There is no hard rule regarding watermarks and logos in performer images, but it is still recommended to avoid them if possible. Sometimes, these images can be cropped to remove unwanted watermarks or logos with your choice of image editing software. Some programs will allow you to "heal" the logo to remove it without cropping. If the logo is unobtrusive, "healing" it would create an odd smear, or removing it entirely would result in an awkward crop, then it may be better to leave it as-is.
 
 ## Multi-Performer Images
 > **Images with multiple performers should be cropped if possible, rejected or removed if better images are available.**

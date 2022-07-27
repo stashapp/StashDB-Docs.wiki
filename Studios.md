@@ -41,7 +41,7 @@ The following sections have been formally approved unless stated otherwise. Cont
 - **[Banned Studios](#banned-studios)**
   > **No studios that repeatedly violate the consent of performers, including "Girls Do Porn" and its spin-off "Girls Do Toys".**
 - **[Amateur Studios](#amateur-studios)**
-  > **Only a limited selection of platforms allowed, with creators used as sub-studios.**
+  > **Only a limited selection of platforms allowed, with creators used as studios.**
 - **[Animated Studios](#animated-studios)**
   > **Only allowed from "professional" studios, not independent content creators.**
 - **[Classic Studios](#classic-studios)**
@@ -57,15 +57,15 @@ Currently, the only studios explicitly banned from StashDB for content alone are
 While not listed individually here, other scenes and studios that are known to violate the consent of their performers are not allowed anywhere on StashDB and will be rejected or removed. Any scenes or images that are known to include underage performers will also be rejected or removed.
 
 ## Amateur Studios
-> **Only a limited selection of platforms allowed, with creators used as sub-studios.**
+> **Only a limited selection of platforms allowed, with creators used as studios.**
 
-Amateur content is currently allowed on StashDB only in limited circumstances. Content is only allowed from a few platforms (ManyVids, Clips4Sale, PornHub, MFC Share) and creators who are considered "pro-am" are preferred. Paywalled subscription services like OnlyFans, Just for Fans, and Patreon are not allowed at this time. Content from other platforms may be allowed in the future, but likely also in limited circumstances.
+Amateur content is currently allowed on StashDB only in limited circumstances. Content is only allowed from a few platforms (ManyVids, Clips4Sale, PornHub, MFC Share, etc.) and creators who are considered "pro-am" are preferred. Paywalled subscription services like OnlyFans, Just for Fans, and Patreon are not allowed at this time. Content from other platforms may be allowed in the future, but likely also in limited circumstances.
 
-Each creator/channel should be a sub-studio of their platform following the naming convention of "Creator Name - Platform" on StashDB. For example, "Jane Doe - ManyVids" would be an appropriate name for a studio. Scenes should not be added with just the platform as the studio, for example "PornHub" or "ManyVids" without a creator sub-studio. If the sub-studio does not exist on StashDB yet, it will need to be created.
+Each creator should be their own studio on StashDB. For example, "Jane Doe" or "Example Productions" would be appropriate names for a studio. This studio will hold scenes produced by the creator across multiple platforms and each scene may contain links to the same video from multiple distributors. Scenes should not be added with just the platform as the studio, for example "PornHub" or "ManyVids" without a creator sub-studio. If the sub-studio does not exist on StashDB yet, it will need to be created. Also note: Studios named after a performer are only used for scenes *released by* that performer. For example: if Jane Doe films a scene for Brazzers Exxtra, that scene will still use "Brazzers Exxtra" as the studio and not "Jane Doe".
+
+For creators that are exclusively on a single platform, the platform may be used as a parent/network studio. For example, if Jane Doe only produces scenes for PornHub then the studio "Jane Doe" can be a sub-studio of "PornHub". If "Jane Doe" scenes are no longer exclusively on PornHub, then PornHub can easily be removed as the parent/network and the studio can be expanded to include other forms of distribution.
 
 Creators must be verified by PornHub for their channel on that platform to be allowed on StashDB. Please see this section dedicated to [adding PornHub scenes](https://github.com/stashapp/StashBox-Docs/wiki/Scenes#pornhub-scenes).
-
-_Unconfirmed guideline, subject to change pending formal approval._
 
 ## Animated Studios
 > **Only allowed from "professional" studios, not independent content creators.**

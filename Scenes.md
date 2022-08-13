@@ -44,8 +44,8 @@ The following sections have been formally approved unless stated otherwise. Cont
 
 - **[Duplicate Scenes](#duplicate-scenes)**
   > **No exact duplicates, prefer to keep entries with more fingerprints.**
-- **[Remasters, Rereleases, and Redistributions](#remasters-rereleases-and-redistributions)**
-  > **Remasters with unique studio pages and rereleases/redistributions with unique edits are allowed.**
+- **[Remasters, Redistributions, and Re-Releases](#remasters-redistributions-and-re-releases)**
+  > **Distinct remasters/redistributions/re-releases are allowed for studio releases, but cross-posted amateur releases only need one entry.**
 - **[PornHub Scenes](#pornhub-scenes)**
   > **Must be original scenes made and uploaded by verified creators.**
 
@@ -58,12 +58,12 @@ Exact duplicates should always be rejected or removed. Exceptions may be made fo
 
 _Unconfirmed guideline, subject to change pending formal approval._
 
-## Remasters, Rereleases, and Redistributions
-> **Remasters with unique studio pages and rereleases/redistributions with unique edits are allowed.**
+## Remasters, Redistributions, and Re-Releases
+> **Distinct remasters/redistributions/re-releases are allowed with unique studio links, but cross-posted amateur releases only need one entry.**
 
-A remaster (higher quality release of an old scene by the same network/studio) is allowed when it has a unique scene entry on the studio website. Redistributions (cross-network releases) and rereleases (same network releases again) are allowed if the different releases feature different edits, as evidenced by significantly different durations and/or PHashes. Please see [this section](#preferred-scene-dates) on which release date to use in these situations.
+Remasters (higher quality release of an old scene by the same network/studio), redistributions (cross-network releases), and re-releases (same network releases again) are allowed when they have a unique scene entry and URL on a studio website. The [preferred scene date](#preferred-scene-dates) is the release date of that particular release, not the original's release date. If a studio changes the release date displayed on their website to make an old scene appear newer, this is not considered a re-release requiring a separate scene entry. All relevant fields including title, description, thumbnail, and scene alias should be sourced from that particular release and not from other releases. Also, please attach a [Remastered](https://stashdb.org/tags/faf494d6-9092-4dd5-86d7-0978c596b547) or [Redistributions](https://stashdb.org/tags/1a3906db-b644-41e3-9fe3-d0a26abb0930) tag when appropriate.
 
-_Unconfirmed guideline, subject to change pending formal approval._
+Note that the above only applies to a "studio website." Self-produced content is often released on multiple [amateur platforms](https://github.com/stashapp/StashBox-Docs/wiki/Studios#amateur-studios) but each release does not require a separate entry on StashDB. Amateur scenes are organized by creator not by platform and scenes are the same way. Use the oldest known release date and whatever the "best" source appears to be for other fields like title, description, thumbnail, etc. There is no specific guidance on what is considered the "best" at this time, so just rely on your own judgment.
 
 ## PornHub Scenes
 > **Must be original scenes made and uploaded by verified creators.**
@@ -118,7 +118,7 @@ The following sections have been formally approved unless stated otherwise. Cont
 ## Preferred Scene Dates
 > **Earliest known release date, or closest approximate date.**
 
-The earliest known release date for a scene is always the preferred scene date. For remastered or re-distributed scenes, the earliest release date refers to the original scene's release and not the remastered or redistributed release. Approximate dates may be accepted if no exact release date can be sourced or verified.
+The earliest known release date for a scene is always the preferred scene date. For [remasters/redistributions/re-releases](#remasters-redistributions-and-re-releases), the earliest release date refers to that particular release and not the original scene. Approximate dates may be accepted if no exact release date can be sourced or verified. Stash-Box will allow you to omit the day or month in these situations.
 
 _Unconfirmed guideline, subject to change pending formal approval._
 
